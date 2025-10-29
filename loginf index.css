@@ -1,0 +1,83 @@
+img {
+    width: 1335px;
+    height: 635px;
+}
+.box {
+    width: 320px;
+    height: 320px;
+    backdrop-filter: blur(10px);
+    background: transparent;
+    border: 1px solid white;
+    position: absolute;
+    margin-top: -500px;
+    border-radius: 10px;
+    margin-left:500px;
+    
+}
+h2 {
+    color: white;
+    margin-left: 120px;
+    font-size: 30px;
+
+}
+input::placeholder {
+    color: white;
+}
+.fp {
+    list-style: none;
+    margin-top: -35px;
+}
+.fp a{
+    color: white;
+    margin-left: 180px;
+}
+i {
+    position: absolute;
+    margin-top: 10px;
+    margin-left: -250px;
+}
+input {
+    outline: none;
+    padding: 10px;
+    width: 250px;
+    margin-left: 25px;
+    color: white;
+    text-align: center;
+    border-radius: 50px;
+    border: none;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 2);
+}
+.check {
+    position: absolute;
+    margin-left: -85px;
+
+}
+label {
+    color: white;
+    margin-left: 50px;
+}
+button {
+    width: 250px;
+    width: 270px;
+    padding: 10px;
+    border-radius: 50px;
+    outline: none;
+    margin-left: 25px;
+    border: none;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.dr {
+    list-style: none;
+    color: white;
+    margin-left: 55px;
+}
+.reg {
+    list-style: none;
+    margin-top: -18px;
+}
+.reg a{
+    color: white;
+    margin-left: 210px;
+}
